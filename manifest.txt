@@ -1,0 +1,7 @@
+KxGGhWiRB8qCk66kAGMLYg1gYBbtGFn1yvEAwBklNrxf+TB3fnxyCfcM2/BAYG8anBRAT2XYo8AehuaHYOgtpg==
+version=1.6.6
+date=26/12/2026
+code=39f907cc1c7a86cec7db83654eb3f255f6903b8ecadfcd85cb2e4103097477af|134448
+assets=e8ef76c584e33cb6835fb5b43e8a61397146956525ecf06fcf5d6a6c85d855bd|4510384
+tg=Dinkout_bot
+note=Sửa: Quà online theo mốc mới của game, chỉ chờ tới 180 phút thay vì 360
