@@ -1,0 +1,7 @@
+AP5PJhLrDFZFXTE9QmwA98GiLlUn7BApy6VwW5zz0XVQqEM9H6lwzN5GwJmAc5OgPezecPMnhTk0YR+XiSMHuQ==
+version=1.6.16
+date=02/01/2027
+code=5fd9d111558a1c26eda91f1e22222aee94e5643a34eba92bf5d4191f0569c33c|139024
+assets=9b44b5d35f86c6ebe9abdac10fa22eea9c6997a89134abb9a5e28c1acfe80452|4534080
+tg=Dinkout_bot
+note=Sửa: Lệnh Telegram gửi lúc bot đang chạy (sweep, scan, arena, kage, autoclick) được xếp hàng chen ngang như nút trên giao diện, xong thì nhắn riêng; /autoclick stop chỉ dừng auto click, daily chạy tiếp
